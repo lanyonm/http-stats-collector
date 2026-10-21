@@ -1,4 +1,8 @@
-# http-stats-collector [![Build Status](https://travis-ci.org/lanyonm/http-stats-collector.svg)](https://travis-ci.org/lanyonm/http-stats-collector) [![Coverage Status](https://coveralls.io/repos/lanyonm/http-stats-collector/badge.svg)](https://coveralls.io/r/lanyonm/http-stats-collector)
+# http-stats-collector
+
+> [!WARNING]
+> **This project is no longer maintained** and has been archived. It was last updated in 2016 against Go 1.4 and predates Go modules, so its dependencies are unpinned and it may not build with current Go without changes. It's kept for reference only. The write-up is [on the blog](https://blog.lanyonm.org/articles/golang-http-stats-collector/).
+
 This program collects [Navigation Timing API](http://www.html5rocks.com/en/tutorials/webperformance/basics/) data and Javascript errors and forwards the information along to the specified recorders (like [StatsD](https://github.com/etsy/statsd/) or [Logstash](http://logstash.net/)).
 
 ## Navigation Timing
